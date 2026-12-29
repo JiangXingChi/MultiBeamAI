@@ -177,7 +177,7 @@ bash clean.sh all
 
 ## 许可证
 
-MIT License — 详见 [LICENSE](LICENSE)
+MIT + No Capture License (MITNC-1.1) — 详见 [LICENSE](LICENSE)
 
 ---
 

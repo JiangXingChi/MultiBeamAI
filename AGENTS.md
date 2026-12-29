@@ -232,4 +232,4 @@ Tests are in `MBJulia/test/runtests.jl`. They cover pure mathematical functions:
 
 ## License
 
-MIT — see LICENSE file.
+MITNC-1.1 — see LICENSE file.
